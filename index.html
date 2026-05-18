@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number - Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="title">🎯 Guess The Number</h1>
+            <p class="subtitle">Can you find the secret number between 1 and 100?</p>
+        </header>
+
+        <!-- Main Game Card -->
+        <div class="game-card">
+            <!-- Game Status Display -->
+            <div class="status-card">
+                <div id="statusDisplay" class="status-display mystery">
+                    <span class="question-mark">?</span>
+                </div>
+                <p id="feedbackText" class="feedback-text">Think of a number...</p>
+            </div>
+
+            <!-- Input Section -->
+            <div class="input-section">
+                <input 
+                    type="number" 
+                    id="guessInput" 
+                    class="guess-input" 
+                    placeholder="Enter a number (1-100)..."
+                    min="1" 
+                    max="100"
+                    autocomplete="off"
+                >
+                <button id="guessBtn" class="guess-button">GUESS</button>
+            </div>
+
+            <!-- Stats Panel -->
+            <div class="stats-panel">
+                <div class="stat">
+                    <span class="stat-label">Current Tries</span>
+                    <span id="triesCounter" class="stat-value">0</span>
+                </div>
+                <div class="divider"></div>
+                <div class="stat">
+                    <span class="stat-label">Best Score</span>
+                    <span id="bestScore" class="stat-value">—</span>
+                </div>
+            </div>
+
+            <!-- Play Again Button -->
+            <button id="playAgainBtn" class="play-again-button hidden">
+                🔄 Play Again
+            </button>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made with <span class="heart">❤️</span> | Challenge yourself to beat your best score!</p>
+        </footer>
+    </div>
+
+    <!-- Confetti Container -->
+    <div id="confetti-container" class="confetti-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

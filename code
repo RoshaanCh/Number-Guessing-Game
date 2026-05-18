@@ -1,0 +1,19 @@
+import random
+computer=random.randint(1,100)
+human=int(input("Enter a number between 1 and 100: "))
+tries=0
+while True:
+    tries=tries+1
+    if human==computer:
+        print(f"Congratulations! You guessed the number in {tries} tries")
+        break
+       
+    elif human>computer:
+        print("Too high! Try again.")
+        human=int(input("Enter a number between 1 and 100: "))
+        
+    elif human<computer:
+        print("Too low! Try again.")
+        human=int(input("Enter a number between 1 and 100: "))
+        
+ 
